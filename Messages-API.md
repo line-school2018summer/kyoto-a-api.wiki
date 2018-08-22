@@ -7,4 +7,4 @@
 |id|Int|The ID of Message|
 
 ### Response
-Message Object
+[Message](https://github.com/line-school2018summer/kyoto-a-api/wiki/Structs#message)
