@@ -1,6 +1,11 @@
 ## GET /messages/{id}
  - get message
 ### Request
+#### Request Headers
+|key|Type|Required?|Description|
+|:---|:---|:---|:---|
+|Token|String|True|JMT Token|
+
 #### Path Paramaters
 |key|Type|Required?|Description|
 |:---|:---|:---|:---|
@@ -12,6 +17,11 @@
 ## PUT /messages/{id}
  - update message
 ### Request
+#### Request Headers
+|key|Type|Required?|Description|
+|:---|:---|:---|:---|
+|Token|String|True|JMT Token|
+
 #### Path Paramaters
 |key|Type|Required?|Description|
 |:---|:---|:---|:---|
@@ -23,11 +33,16 @@
 |text|String|true|text for update|
 
 ### Response
-[updated Message](https://github.com/line-school2018summer/kyoto-a-api/wiki/Structs#message)
+[Message](https://github.com/line-school2018summer/kyoto-a-api/wiki/Structs#message)
 
 ## DELETE /message/{id}
 - delete message
 ### Request
+#### Request Headers
+|key|Type|Required?|Description|
+|:---|:---|:---|:---|
+|Token|String|True|JMT Token|
+
 #### Path Paramaters
 |key|Type|Required?|Description|
 |:---|:---|:---|:---|
