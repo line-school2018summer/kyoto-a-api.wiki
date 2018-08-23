@@ -16,7 +16,7 @@
 |created_at|DateTime|true|This user created at|
 |updated_at|DateTime|true|This user updated at|
 
-## Rooms
+## Room
 |key|Type|Required?|Description|
 |:---|:---|:---|:---|
 |id|Long|true|id of the room|
