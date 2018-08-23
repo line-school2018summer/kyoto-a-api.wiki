@@ -1,7 +1,7 @@
 ## APIs
  - Users
  - Rooms
- - Messages
+ - [Messages](https://github.com/line-school2018summer/kyoto-a-api/wiki/Messages-API)
 
 ## Structs
  - User
